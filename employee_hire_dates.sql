@@ -10,7 +10,7 @@ SELECT
 BusinessEntityID,
 JobTitle,
 HireDate,
-MONTH(HireDate) AS IseGirisYili
+MONTH(HireDate) AS IseGirisAyi
 FROM HumanResources.Employee;
 GO
 
